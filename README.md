@@ -32,3 +32,4 @@ docker compose up --build
 - `src/app/(site)` pages publiques · `src/app/(auth)` espace membre
 - `src/lib/api.ts` : client API sécurisé · `src/middleware.ts` : CSP
 - `SECURITY.md` : attaques couvertes et protections
+# mywma-frontend
