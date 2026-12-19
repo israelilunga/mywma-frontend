@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /espace-membre
+Disallow: /inscription
+Disallow: /verification-email
+Disallow: /reinitialisation
+Disallow: /mot-de-passe-oublie

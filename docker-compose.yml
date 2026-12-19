@@ -1,0 +1,21 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        # Valeurs prises dans .env (voir .env.example), sinon valeurs par défaut.
+        API_URL: ${API_URL:-http://host.docker.internal:8000}
+        NEXT_PUBLIC_APP_URL: ${NEXT_PUBLIC_APP_URL:-http://localhost:3000}
+    image: mywma-frontend
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    # Durcissement du conteneur
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /app/.next/cache
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    extra_hosts:
+      - "host.docker.internal:host-gateway" # permet d'atteindre une API lancée sur la machine hôte (Linux)

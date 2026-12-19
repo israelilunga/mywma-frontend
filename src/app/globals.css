@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Design tokens MYWMA : source unique de vérité (miroir du Figma « Design system »).
+   Grille 4/8/12/16/24/32/48 = échelle d'espacement Tailwind (1 unité = 4px). */
+@theme inline {
+  --color-brand-700: #8c0909; /* Rouge principal */
+  --color-brand-600: #ab0e0e; /* Accent */
+  --color-live: #c30606; /* Signal direct */
+  --color-brand-50: #f8e6e3; /* Teinte douce (boutons secondaires, badges) */
+  --color-night: #260c0f; /* Fond sombre (hero, footer) */
+  --color-ink: #1a0f10; /* Texte principal */
+  --color-muted: #6b5b5b; /* Texte secondaire */
+  --color-surface: #f9f4f1; /* Fond chaleureux de page */
+  --color-line: #eadfda; /* Bordures */
+  --color-success: #1f6b3a;
+
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-brand-700);
+    outline-offset: 2px;
+  }
+}
